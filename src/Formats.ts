@@ -40,6 +40,7 @@ const Formats = {
   BMP: new FormatDefinition("Microsoft Windows bitmap image", "bmp", "bmp", "image/bmp", Category.IMAGE),
   TIFF: new FormatDefinition("Tagged Image File Format", "tiff", "tiff", "image/tiff", Category.IMAGE),
   QOI: new FormatDefinition("Quite OK Image", "qoi", "qoi", "image/x-qoi", Category.IMAGE),
+  BRUH: new FormatDefinition("BRUH Image Format", "bruh", "bruh", "image/x-bruhiff", Category.IMAGE),
   OTA: new FormatDefinition("Over The Air bitmap", "ota", "otb", "image/x-ota", Category.IMAGE),
   RGB: new FormatDefinition("Raw red, green, and blue samples", "rgb", "rgb", "image/x-rgb", Category.IMAGE),
   RGBA: new FormatDefinition("Raw red, green, blue, and alpha samples", "rgba", "rgba", "image/x-rgba", Category.IMAGE),
