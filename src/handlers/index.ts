@@ -8,6 +8,7 @@ import { stripHandler, type FormatHandler, type HandlerDefinition } from "../For
 // (import pepsiColaHandler named "pepsiCola" from cola.ts)
 // oxfmt-ignore
 const HANDLERS = {
+  bruh: {},
   epub: {},
   pandoc: {},
   typst: {},
